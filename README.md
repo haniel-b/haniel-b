@@ -4,21 +4,6 @@
 
 <p align="left">I'm Haniel — but you can call me Hani o/</p>
 
-###
-
-<h3 align="left">💡 About Me</h3>
-
-###
-
-<p align="left">
-- I'm a <b>Fullstack Developer</b> based in <i>Campinas, SP — Brazil</i> <br>
-- I hold a <b>Bachelor’s degree in Software Engineering</b> from <i>PUC Campinas</i> <br>
-- Currently working at <b>Cogecom</b>, crafting digital products with <b>React</b> and <b>React Native</b> <br>
-- Passionate about <b>building meaningful, well-architected, and beautifully designed software</b> that solves real problems <br>
-- Always exploring new technologies and aiming to write <b>clean, efficient, and maintainable code</b>
-</p>
-
-###
 
 <h3 align="left">🧰 Tech Stack</h3>
 
@@ -59,27 +44,3 @@
   <img width="14" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="44" alt="fastapi logo" />
 </div>
-
-###
-
-<h3 align="left">📊 GitHub Stats</h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=haniel-b&locale=en&mode=daily&theme=tokyonight&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph" /> 
-  <br><br>
-  <img src="https://github-profile-trophy.vercel.app?username=haniel-b&theme=tokyonight&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph" />
-  <br><br>
-
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haniel-b/haniel-b/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haniel-b/haniel-b/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/haniel-b/haniel-b/output/pacman-contribution-graph.svg">
-</picture>
-
-###
-
-<h3 align="center">✨ "Code is like art — when it's done right, it speaks for itself."</h3>
